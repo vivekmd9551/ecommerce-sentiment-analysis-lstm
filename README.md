@@ -2,12 +2,12 @@
 
 <p align="center">
 
-![Python](https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-orange?style=for-the-badge&logo=tensorflow)
-![Keras](https://img.shields.io/badge/Keras-Deep%20Learning-red?style=for-the-badge&logo=keras)
-![NLP](https://img.shields.io/badge/NLP-Sentiment%20Analysis-green?style=for-the-badge)
-![LSTM](https://img.shields.io/badge/LSTM-Neural%20Network-purple?style=for-the-badge)
-![Status](https://img.shields.io/badge/Project-Completed-brightgreen?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python"/>
+<img src="https://img.shields.io/badge/TensorFlow-2.x-FF6F00?style=for-the-badge&logo=tensorflow"/>
+<img src="https://img.shields.io/badge/Keras-Deep%20Learning-D00000?style=for-the-badge&logo=keras"/>
+<img src="https://img.shields.io/badge/NLP-Sentiment%20Analysis-4CAF50?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LSTM-Neural%20Network-8E44AD?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Status-Completed-success?style=for-the-badge"/>
 
 </p>
 
@@ -15,32 +15,21 @@
 
 # 📖 Project Overview
 
-This project performs **Sentiment Analysis** using **Natural Language Processing (NLP)** and **Deep Learning**.
+This project focuses on **Sentiment Analysis** using **Natural Language Processing (NLP)** and **Deep Learning** techniques.
 
-The model uses an **LSTM (Long Short-Term Memory)** neural network to classify text into:
+The model is built using an **LSTM (Long Short-Term Memory)** neural network to classify customer reviews into **Positive** and **Negative** sentiments.
 
-- 😀 Positive
-- 😞 Negative
-
-The project demonstrates a complete NLP pipeline from text preprocessing to model evaluation and prediction.
+The project demonstrates an end-to-end NLP workflow, including text preprocessing, tokenization, sequence padding, model training, evaluation, and sentiment prediction.
 
 ---
 
-# 🎯 Features
+# 🎯 Objectives
 
-✅ Text Cleaning
-
-✅ Tokenization
-
-✅ Sequence Padding
-
-✅ LSTM Deep Learning Model
-
-✅ Binary Sentiment Classification
-
-✅ Accuracy & Loss Visualization
-
-✅ Custom Text Prediction
+- Build a Deep Learning model for sentiment classification.
+- Perform text preprocessing and feature preparation.
+- Train an LSTM network for binary classification.
+- Evaluate model performance.
+- Predict sentiment for unseen text.
 
 ---
 
@@ -49,152 +38,174 @@ The project demonstrates a complete NLP pipeline from text preprocessing to mode
 | Technology | Purpose |
 |------------|---------|
 | 🐍 Python | Programming Language |
-| 🤖 TensorFlow | Deep Learning |
-| 🔥 Keras | Neural Networks |
+| 🤖 TensorFlow | Deep Learning Framework |
+| 🔥 Keras | Neural Network API |
 | 📊 Pandas | Data Processing |
 | 🔢 NumPy | Numerical Computing |
-| 📈 Matplotlib | Visualization |
-| 📚 Scikit-Learn | Train/Test Split |
+| 📈 Matplotlib | Data Visualization |
+| 📚 Scikit-learn | Model Evaluation & Data Splitting |
 
 ---
 
 # 📂 Dataset
 
-The project uses a large sentiment dataset containing positive and negative text samples.
+The project uses an **E-Commerce Sentiment Dataset** consisting of customer reviews labeled according to their sentiment.
 
-Dataset includes:
+### Sentiment Labels
 
-- Positive Reviews
-- Negative Reviews
-
-Binary Labels:
-
-- 0 → Negative
-- 1 → Positive
+- 😀 Positive
+- 😞 Negative
 
 ---
 
 # 🧹 Data Preprocessing
 
-✔ Lowercase Conversion
+The following preprocessing techniques were applied:
 
-✔ URL Removal
-
-✔ Mention Removal
-
-✔ Special Character Removal
-
-✔ Tokenization
-
-✔ Sequence Padding
-
----
-
-# 🏗 Model Architecture
-
-- Embedding Layer
-- LSTM Layer (64 Units)
-- Dense Layer
-- Dropout Layer
-- Sigmoid Output Layer
+- ✅ Lowercase Conversion
+- ✅ Removing URLs
+- ✅ Removing HTML Tags
+- ✅ Removing Special Characters
+- ✅ Removing Numbers
+- ✅ Removing Extra Spaces
+- ✅ Tokenization
+- ✅ Sequence Padding
 
 ---
 
-# ⚙ Training Configuration
+# 🏗️ Model Architecture
+
+The Deep Learning model consists of:
+
+- 📌 Embedding Layer
+- 📌 LSTM Layer
+- 📌 Dropout Layer
+- 📌 Dense Layer
+- 📌 Sigmoid Output Layer
+
+---
+
+# ⚙️ Training Configuration
 
 | Parameter | Value |
 |-----------|-------|
 | Optimizer | Adam |
-| Loss | Binary Crossentropy |
-| Epochs | 5 |
-| Batch Size | 64 |
-| Vocabulary Size | 10,000 |
-| Sequence Length | 100 |
+| Loss Function | Binary Crossentropy |
+| Output Activation | Sigmoid |
+| Model Type | LSTM |
+| Task | Binary Classification |
 
 ---
 
-# 📊 Workflow
+# 🔄 Project Workflow
 
 ```text
-Raw Text
-    │
-    ▼
+Customer Reviews
+        │
+        ▼
 Text Cleaning
-    │
-    ▼
+        │
+        ▼
 Tokenization
-    │
-    ▼
+        │
+        ▼
 Sequence Padding
-    │
-    ▼
+        │
+        ▼
 Embedding Layer
-    │
-    ▼
+        │
+        ▼
 LSTM Network
-    │
-    ▼
+        │
+        ▼
 Prediction
-    │
-    ▼
-Positive / Negative
+        │
+        ▼
+Positive 😊 / Negative 😞
 ```
 
 ---
 
-# 📈 Model Evaluation
+# 📊 Model Results
 
-The model is evaluated using:
+The LSTM model was trained for **5 epochs** on the preprocessed sentiment dataset.
 
-- Training Accuracy
-- Validation Accuracy
-- Training Loss
-- Validation Loss
+| Metric | Value |
+|--------|-------|
+| 🎯 Final Training Accuracy | **86.60%** |
+| 📈 Final Validation Accuracy | **76.15%** |
+| 📉 Final Training Loss | **0.2953** |
+| 📉 Final Validation Loss | **0.6325** |
 
-Performance graphs are generated after training.
+### 📌 Training Summary
+
+| Epoch | Training Accuracy | Validation Accuracy |
+|------:|------------------:|--------------------:|
+| 1 | 66.44% | 76.97% |
+| 2 | 80.78% | 76.79% |
+| 3 | 83.63% | 76.66% |
+| 4 | 84.70% | 76.77% |
+| 5 | **86.60%** | **76.15%** |
+
+> **Observation:** The training accuracy steadily increased from **66.44%** to **86.60%**, while the validation accuracy remained around **76–77%**. The increase in validation loss during later epochs suggests the model begins to overfit after several training epochs.
 
 ---
 
 # 🚀 Future Improvements
 
-- Add GRU Model
-- Add Bidirectional LSTM
-- Hyperparameter Tuning
-- Deploy using Streamlit
-- Multi-Class Sentiment Analysis
+- Improve text preprocessing.
+- Hyperparameter tuning.
+- Use Bidirectional LSTM.
+- Experiment with GRU networks.
+- Deploy using Streamlit or Flask.
+- Extend to Multi-Class Sentiment Analysis.
 
 ---
 
 # 📂 Repository Structure
 
-```
+```text
 📦 ecommerce-sentiment-analysis-lstm
 │
 ├── 📄 Sentiment_analysis_e_commerce.ipynb
 ├── 📄 README.md
 ├── 📄 requirements.txt
+└── 📄 LICENSE (Optional)
 ```
+
+---
+
+# 💡 Key Skills Demonstrated
+
+- Natural Language Processing (NLP)
+- Deep Learning
+- LSTM Networks
+- Text Classification
+- TensorFlow & Keras
+- Data Preprocessing
+- Machine Learning Workflow
 
 ---
 
 # 🎓 Internship Project
 
-This project was completed as part of my **Data Science Internship** to demonstrate practical skills in:
+This project was completed as part of my **Data Science Internship**, demonstrating practical experience in:
 
-- Natural Language Processing (NLP)
+- Natural Language Processing
 - Deep Learning
 - TensorFlow
+- Keras
 - LSTM Networks
-- Text Classification
+- Sentiment Analysis
 
 ---
 
 # 👨‍💻 Author
 
-**Vivek M D**
+## Vivek M D
 
 🎓 Data Science Enthusiast
 
-💡 Passionate about AI, Machine Learning, Deep Learning & NLP
+💻 Passionate about Artificial Intelligence, Machine Learning, Deep Learning, and NLP.
 
-⭐ If you found this project useful, consider giving it a **Star**!
+⭐ **If you found this project useful, consider giving it a Star!**
