@@ -173,7 +173,6 @@ Performance graphs are generated after training.
 ├── 📄 Sentiment_analysis_e_commerce.ipynb
 ├── 📄 README.md
 ├── 📄 requirements.txt
-└── 📄 LICENSE (Optional)
 ```
 
 ---
